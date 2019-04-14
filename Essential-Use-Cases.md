@@ -11,6 +11,7 @@
 - [Generate Key](#generate-key)
 - [Encrypt plaintext](#encrypt-plaintext)
 - [Decrypt plaintext](#decrypt-plaintext)
+- [View item in Vault](#view-item-in-vault)
 
 ## Create new user account
 
@@ -188,3 +189,18 @@
 | | Currently selected encryption method is read |
 | | Editable "Output" field is cleared of any text |
 | | Text is decrypted and displayed in editable "Output" text field |
+
+## View item in Vault
+
+**ID:** UC 12
+
+**Preconditions:** Vault is displayed
+
+**Postconditions:** None.
+
+| User Intention                                   | System Responsibility                                      |
+|--------------------------------------------------|------------------------------------------------------------|
+| User highlights desired item on list | |
+| User presses "View Selected" button | Displays Item View window |
+| User presses "Close" button | Item View window closes|
+
