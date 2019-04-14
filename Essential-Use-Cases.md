@@ -134,3 +134,54 @@
 | Option B2: User presses "Confirm Delete" button | Confirmatory prompt is closed |
 | | User account and all Vault data associated with it are deleted |
 | | Login screen is displayed |
+
+## Generate Key
+
+**ID:** UC 9
+
+**Preconditions:** Main screen is displayed.
+
+**Postconditions:** None.
+
+| User Intention                                   | System Responsibility                                      |
+|--------------------------------------------------|------------------------------------------------------------|
+| User selects desired encryption standard from dropdown menu | |
+| User presses "Generate Key" button | Encryption standard is read from menu |
+| | Key is generated and displayed inside editable field |
+
+## Encrypt plaintext
+
+**ID:** UC 10
+
+**Preconditions:** Main screen is displayed.
+
+**Postconditions:** None.
+
+| User Intention                                   | System Responsibility                                      |
+|--------------------------------------------------|------------------------------------------------------------|
+| User enters or generates key into editable "Key" field | |
+| User enters text to be encrypted | | 
+| User presses "Encrypt" button | Key is read |
+| | Text is read | 
+| | Currently selected encryption method is read |
+| | Editable "Output" field is cleared of any text |
+| | Text is encrypted and displayed in editable "Output" text field |
+
+
+## Decrypt plaintext
+
+**ID:** UC 11
+
+**Preconditions:** Main screen is displayed.
+
+**Postconditions:** None.
+
+| User Intention                                   | System Responsibility                                      |
+|--------------------------------------------------|------------------------------------------------------------|
+| User enters or generates key into editable "Key" field | |
+| User enters text to be decrypted | | 
+| User presses "Decrypt" button | Key is read |
+| | Text is read | 
+| | Currently selected encryption method is read |
+| | Editable "Output" field is cleared of any text |
+| | Text is decrypted and displayed in editable "Output" text field |
