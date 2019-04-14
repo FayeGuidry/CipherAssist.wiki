@@ -77,3 +77,37 @@
 | Option A: User presses "Save Entry" button | Entry is stored with timestamp
 | | Entry creation window is closed |
 | Option B: User presses "Cancel" button | Entry creation window is closed without saving |
+
+## Edit a file in the Vault
+
+**ID:** UC 6
+
+**Preconditions:** Vault is displayed.
+
+**Postconditions:** None.
+
+| User Intention                                   | System Responsibility                                      |
+|--------------------------------------------------|------------------------------------------------------------|
+| User highlights file they desire to edit | |
+| User presses "Edit Item" button | Entry edit window is opened |
+| Option A: User presses "Cancel" button | Entry edit window is closed |
+| Option B: User changes data fields | |
+| User presses "Save Changes" button | Changes are stored |
+| | Entry edit window is closed |
+
+## Delete a Vault item
+
+**ID:** UC 7
+
+**Preconditions:** Vault is displayed.
+
+**Postconditions:** None.
+
+| User Intention                                   | System Responsibility                                      |
+|--------------------------------------------------|------------------------------------------------------------|
+| User highlights item to be deleted | |
+| User presses "Delete Item" button | Prompt is displayed to confirm item deletion |
+| Option A: User presses "Cancel" button | Prompt is closed; no changes |
+| Option B: User presses "Confirm Delete" button | Prompt is closed |
+| | Item is deleted from Vault |
+| | Vault list is refreshed |
