@@ -8,3 +8,6 @@ This application was created for our CS220 Data Structures class at Southern Ill
 # About the Design
 # Documentation & Models
 [Essential Use Cases](https://github.com/ConnorGuidry/CipherAssist/wiki/Essential-Use-Cases)
+
+[CRC Cards](https://github.com/ConnorGuidry/CipherAssist/wiki/CRC-Cards)
+
