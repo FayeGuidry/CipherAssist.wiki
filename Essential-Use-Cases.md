@@ -111,3 +111,21 @@
 | Option B: User presses "Confirm Delete" button | Prompt is closed |
 | | Item is deleted from Vault |
 | | Vault list is refreshed |
+
+## Delete own account
+
+**ID:** UC 8
+
+**Preconditions:** Main screen is displayed.
+
+**Postconditions:** Login screen is displayed.
+
+| User Intention                                   | System Responsibility                                      |
+|--------------------------------------------------|------------------------------------------------------------|
+| User presses "Advanced Settings" button | Advanced settings window is opened |
+| Option A: User presses "Close" button | Advanced settings window is closed |
+| Option B: User presses "Delete This Account" button | Confirmatory prompt is opened |
+| Option B1: User presses "Cancel" button | Confirmatory prompt is closed |
+| Option B2: User presses "Confirm Delete" button | Confirmatory prompt is closed |
+| | User account and all Vault data associated with it are deleted |
+| | Login screen is displayed |
