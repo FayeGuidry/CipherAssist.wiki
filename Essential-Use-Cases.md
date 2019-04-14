@@ -10,11 +10,31 @@
 
 **Preconditions:** None.
 
-**Postconditions:** User logged into newly created account.
+**Postconditions:** None.
 
 | User Intention                                   | System Responsibility                                      |
 |--------------------------------------------------|------------------------------------------------------------|
-| User presses "Create Account" button             | Prompts with new window requesting desired username/password |
-| User inputs desired info and presses "Create" button | New account object is created and stored from user input |
+| User presses "Create Account" button             | Prompts with new window for username, password, and password hint |
+| Option A: User inputs info and presses "Create" button | New account is created and stored from user input |
+| | Account creation window is closed |
+| Option B: User presses "Cancel" button | Account creation window is closed |
+
+## Log into account
+
+**ID:** UC 2
+
+**Preconditions:** None.
+
+**Postconditions:** Main screen is displayed.
+
+| User Intention                                   | System Responsibility                                      |
+|--------------------------------------------------|------------------------------------------------------------|
+| User enters username and password             |  |
+| Option A: User presses "Log In" button | Verifies login data is correct |
+| | Outcome A: Login data incorrect, display warning |
+| | Outcome B: Login data verified, main screen displayed |
+| Option B: User presses "Hint" button | Retrieves hint for entered username |
+| | Outcome C: No hint found for username, warning displayed |
+| | Outcome D: Hint found, displayed in new window |
 
 
