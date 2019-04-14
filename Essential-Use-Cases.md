@@ -1,8 +1,13 @@
-# CipherAssist Essential Use Cases
-
 # Table of Contents
 
 - [Create new user account](#create-new-user-account)
+- [Log into account](#log-into-account)
+- [Log out of account](#log-out-of-account)
+- [Access Vault (Saved data)](#access-vault--saved-data-)
+- [Save plaintext data in Vault](#save-plaintext-data-in-vault)
+- [Edit a file in the Vault](#edit-a-file-in-the-vault)
+- [Delete a Vault item](#delete-a-vault-item)
+- [Delete own account](#delete-own-account)
 
 ## Create new user account
 
