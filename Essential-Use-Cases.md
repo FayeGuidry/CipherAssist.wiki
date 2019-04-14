@@ -37,4 +37,43 @@
 | | Outcome C: No hint found for username, warning displayed |
 | | Outcome D: Hint found, displayed in new window |
 
+## Log out of account
 
+**ID:** UC 3
+
+**Preconditions:** Main screen is displayed.
+
+**Postconditions:** Login screen is displayed
+
+| User Intention                                   | System Responsibility                                      |
+|--------------------------------------------------|------------------------------------------------------------|
+| User presses "Log Out" button | Account is exited |
+| | Returned to login screen |
+
+## Access Vault (Saved data)
+
+**ID:** UC 4
+
+**Preconditions:** Main screen is displayed.
+
+**Postconditions:** Vault is displayed.
+
+| User Intention                                   | System Responsibility                                      |
+|--------------------------------------------------|------------------------------------------------------------|
+| User presses "Open Vault" button | Vault is displayed |
+
+## Save plaintext data in Vault
+
+**ID:** UC 5
+
+**Preconditions:** Vault is displayed.
+
+**Postconditions:** None.
+
+| User Intention                                   | System Responsibility                                      |
+|--------------------------------------------------|------------------------------------------------------------|
+| User presses "New Entry" button | Entry creation window is displayed |
+| User enters entry name, plaintext data | |
+| Option A: User presses "Save Entry" button | Entry is stored with timestamp
+| | Entry creation window is closed |
+| Option B: User presses "Cancel" button | Entry creation window is closed without saving |
