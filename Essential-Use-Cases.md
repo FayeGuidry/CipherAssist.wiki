@@ -8,6 +8,9 @@
 - [Edit a file in the Vault](#edit-a-file-in-the-vault)
 - [Delete a Vault item](#delete-a-vault-item)
 - [Delete own account](#delete-own-account)
+- [Generate Key](#generate-key)
+- [Encrypt plaintext](#encrypt-plaintext)
+- [Decrypt plaintext](#decrypt-plaintext)
 
 ## Create new user account
 
