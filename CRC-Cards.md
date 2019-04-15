@@ -1,7 +1,5 @@
 **Under Construction**
 
-CRC Cards go here.
-
 # Table of Contents
 
 ## VaultItem
@@ -17,6 +15,7 @@ CRC Cards go here.
 | Vault | |
 |---|---|
 | Has VaultItem(s) | VaultItem |
+| | User |
 
 ## User
 
@@ -24,5 +23,6 @@ CRC Cards go here.
 |---|---|
 | Has Vault | Vault |
 | Has username | Persistence |
+
 
 
