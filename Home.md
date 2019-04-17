@@ -11,3 +11,5 @@ This application was created for our CS220 Data Structures class at Southern Ill
 
 [CRC Cards](https://github.com/ConnorGuidry/CipherAssist/wiki/CRC-Cards)
 
+[UML Class Diagram](https://github.com/ConnorGuidry/CipherAssist/wiki/UML-Class-Diagram)
+
